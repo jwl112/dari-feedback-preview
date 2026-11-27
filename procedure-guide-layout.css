@@ -1,0 +1,66 @@
+/* Long translations and RTL share the same compact five-stage diagram. */
+html{scrollbar-gutter:stable}
+.nav button,.tools-menu>summary,.stage-node strong,.location-strip button,.branch-node,.chip,.dialog-actions button{white-space:normal;overflow-wrap:anywhere;word-break:normal;hyphens:auto}
+.stage-node{height:auto;min-height:112px;justify-content:flex-start;padding-top:14px}
+.stage-node strong{padding-inline:0!important;line-height:1.45}
+.stage-node .step-no{flex:none}
+.task>div{min-width:0}
+.row>*{min-width:0}
+button.link,.answer-buttons button,.nav button,.branch-node,th,td{text-align:start}
+.location-strip button{flex-shrink:0;max-width:48%}
+.tools-list{max-width:calc(100vw - 36px)}
+.tools-list button{text-align:start}
+.dari-embedded .site-header{height:auto;min-height:60px;padding-block:8px}
+.dari-embedded .nav{min-width:0}
+.dari-embedded .nav button{line-height:1.5;min-width:0}
+[dir="rtl"] .flow-main>li:not(:last-child):after{right:auto;left:-17px;content:'←'}
+[dir="rtl"] .tools-list{right:auto;left:0}
+[dir="rtl"] .knowledge summary{padding-right:0;padding-left:10px}
+[dir="rtl"] .sources,[dir="rtl"] .review-grid ul{padding-right:20px;padding-left:0}
+[dir="rtl"] .storage-status.is-error{border-left:0;border-right:2px solid #444}
+[dir="rtl"] .here-label{right:auto;left:50%;transform:translateX(-50%)}
+[dir="rtl"] .mini-label,[dir="rtl"] .eyebrow,[dir="rtl"] .question-number{letter-spacing:normal}
+.institution .address{unicode-bidi:plaintext;overflow-wrap:anywhere}
+@media(max-width:700px){
+  .dari-embedded .site-header{grid-template-columns:minmax(0,1fr) auto;gap:8px;padding-inline:12px}
+  .dari-embedded .site-header>.nav{gap:7px;align-items:stretch}
+  .dari-embedded .site-header>.nav button{flex:1;padding-inline:1px;font-size:11px;white-space:normal}
+  .dari-embedded .header-tools{max-width:52px}
+  .dari-embedded .tools-menu>summary{line-height:1.4;font-size:10px}
+  .flow-main{gap:7px;align-items:stretch}
+  .stage-node{min-height:116px;height:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:14px 2px 5px}
+  .stage-node strong{font-size:11px;line-height:1.4;width:100%;text-align:center}
+  .stage-node.is-current strong{padding-inline:0}
+  .flow-main>li:not(:last-child):after{top:28px;right:-8px;left:auto;bottom:auto;content:'→';font-size:11px}
+  [dir="rtl"] .flow-main>li:not(:last-child):after{left:-8px;right:auto;top:28px;content:'←'}
+  .here-label{font-size:9px;max-width:100%;overflow-wrap:anywhere;white-space:normal;line-height:1.1}
+  .location-strip{gap:10px}
+  .location-strip button{max-width:48%;font-size:11px;line-height:1.5;min-width:0}
+  .outcome-buttons{flex-wrap:wrap}
+  .outcome-buttons button{min-width:0;flex:1}
+  .roadmap-footer{gap:9px;flex-wrap:wrap}
+}
+/* #33: four balanced destinations, with the procedure itself as the visual focus. */
+.site-header>.nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;width:100%;min-width:0}
+.site-header>.nav button{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-width:0;min-height:56px;margin:0;padding:10px 6px;font-size:13px;line-height:1.5;text-align:center;border:0;border-radius:0;background:#fff;color:#6b6b6b;white-space:normal;overflow-wrap:anywhere}
+.site-header>.nav button[aria-current="page"]{color:#171717;font-weight:700}
+.site-header>.nav button[aria-current="page"]:after{content:"";position:absolute;inset-inline:6px;bottom:0;height:2px;background:#171717}
+.site-header>.nav button:focus-visible{outline:2px solid #171717;outline-offset:-4px}
+.dari-embedded .site-header{grid-template-columns:minmax(0,1fr);padding:0 20px;gap:0;min-height:56px}
+.dari-embedded .site-header>.nav{grid-column:1;gap:0}
+.dari-embedded .site-header>.nav button{font-size:13px;padding:10px 6px;min-height:56px}
+.overview-title:has(>#home-title){margin-bottom:20px}
+.overview-title>#home-title{margin:0}
+.flow-card{padding:20px 16px;margin-bottom:20px}
+.flow-main{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0;padding:0;align-items:stretch}
+.flow-main .stage-node{min-height:92px;height:auto;padding:12px 2px;gap:10px}
+.flow-main .stage-node strong{font-size:12px;line-height:1.5;padding:0;overflow-wrap:anywhere}
+.flow-main>li:not(:last-child):after{top:25px;right:-8px;left:auto;bottom:auto;content:'→';font-size:11px}
+[dir="rtl"] .flow-main>li:not(:last-child):after{left:-8px;right:auto;top:25px;content:'←'}
+@media(max-width:370px){.dari-embedded .site-header{padding-inline:16px}.dari-embedded .site-header>.nav button{font-size:12px;padding-inline:4px}.flow-card{padding:18px 12px}.flow-main .stage-node strong{font-size:11px}}
+
+.procedure-intro{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.procedure-intro p{margin:0;color:#6b6b6b;font-size:13px;line-height:1.6}
+.flow-card .flow-diagram{min-height:0}
+.flow-card .flow-diagram .flow-main{padding-top:0}
+.flow-main .stage-node{min-height:0}
